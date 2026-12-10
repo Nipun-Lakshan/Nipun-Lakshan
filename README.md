@@ -119,6 +119,10 @@ my technical knowledge.
   <img src="https://streak-stats.demolab.com?user=Nipun-Lakshan&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Streak"/>
 </p>
 
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Nipun-Lakshan&layout=compact&theme=tokyonight" width="100%" alt="Most Used Languages"/>
+</p>
+
 ---
 
 ## 🌐 Contact Me
